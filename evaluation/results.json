@@ -1,0 +1,27 @@
+{
+  "tool": {
+    "name": "PipelineSentinel",
+    "version": "0.1.0"
+  },
+  "dataset": "evaluation/dataset",
+  "ground_truth": "evaluation/ground_truth.json",
+  "scanners": [
+    "secrets",
+    "github-actions",
+    "semgrep"
+  ],
+  "dataset_files": 3,
+  "expected_findings": 5,
+  "actual_findings": 5,
+  "scan_seconds": 7.482769,
+  "metrics": {
+    "true_positives": 5,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "false_positives": [],
+  "false_negatives": []
+}

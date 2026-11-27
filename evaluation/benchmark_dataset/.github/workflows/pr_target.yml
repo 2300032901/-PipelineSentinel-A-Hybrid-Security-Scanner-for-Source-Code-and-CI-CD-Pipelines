@@ -1,0 +1,9 @@
+name: Pull request target fixture
+on:
+  pull_request_target:
+permissions:
+  contents: read
+jobs:
+  label:
+    steps:
+      - run: echo "label"

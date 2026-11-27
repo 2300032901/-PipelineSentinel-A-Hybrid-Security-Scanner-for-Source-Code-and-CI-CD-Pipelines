@@ -1,0 +1,5 @@
+{
+  "api_key": null,
+  "password": "example",
+  "token": "${SERVICE_TOKEN}"
+}

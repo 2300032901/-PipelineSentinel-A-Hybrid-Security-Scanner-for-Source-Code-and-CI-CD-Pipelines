@@ -1,0 +1,19 @@
+rules:
+  - id: python.eval
+    message: Avoid eval() on data that could be influenced by a user.
+    severity: ERROR
+    languages: [python]
+    pattern: eval(...)
+  - id: python.exec
+    message: Avoid exec() on data that could be influenced by a user.
+    severity: ERROR
+    languages: [python]
+    pattern: exec(...)
+  - id: python.subprocess-shell
+    message: Review shell=True; prefer argument lists with shell=False.
+    severity: WARNING
+    languages: [python]
+    pattern: subprocess.$FUNC(..., shell=True, ...)
+    metavariable-regex:
+      metavariable: $FUNC
+      regex: ^(run|call|check_call|check_output|Popen)$

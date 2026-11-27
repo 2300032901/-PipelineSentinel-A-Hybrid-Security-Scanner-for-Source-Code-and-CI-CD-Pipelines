@@ -1,0 +1,9 @@
+name: Unsafe evaluation fixture
+on:
+  pull_request_target:
+permissions:
+  contents: write
+jobs:
+  audit:
+    steps:
+      - run: echo "${{ github.event.issue.title }}"

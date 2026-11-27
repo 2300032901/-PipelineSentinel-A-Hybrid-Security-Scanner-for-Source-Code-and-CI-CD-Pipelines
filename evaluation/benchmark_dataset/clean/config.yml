@@ -1,0 +1,5 @@
+credentials:
+  password: "${DATABASE_PASSWORD}"
+  api_token: "YOUR_API_TOKEN"
+permissions:
+  contents: read

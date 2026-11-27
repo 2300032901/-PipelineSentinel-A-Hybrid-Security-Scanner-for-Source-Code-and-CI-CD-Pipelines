@@ -1,0 +1,38 @@
+name: PipelineSentinel security scan
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Run tests
+        run: pytest -q
+      - name: Measure scanner precision, recall, and F1
+        run: >-
+          python -m pipelinesentinel.evaluate evaluation/benchmark_dataset
+          --ground-truth evaluation/benchmark_ground_truth.json
+          --output reports/benchmark-evaluation.json
+      - name: Run security scanner
+        run: python -m pipelinesentinel . --pip-audit --fail-on critical
+      - name: Upload scan and evaluation reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipelinesentinel-reports
+          path: reports/

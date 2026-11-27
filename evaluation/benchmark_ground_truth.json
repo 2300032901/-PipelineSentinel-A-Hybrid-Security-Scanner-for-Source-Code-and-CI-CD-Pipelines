@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "findings": [
+    {
+      "rule_id": "PS-SECRET-001",
+      "engine": "secrets",
+      "file": "secrets/python_password.py",
+      "line": 1
+    },
+    {
+      "rule_id": "PS-SECRET-001",
+      "engine": "secrets",
+      "file": "secrets/python_high_entropy.py",
+      "line": 1
+    },
+    {
+      "rule_id": "PS-SECRET-001",
+      "engine": "secrets",
+      "file": "secrets/config.json",
+      "line": 1
+    },
+    {
+      "rule_id": "PS-SECRET-001",
+      "engine": "secrets",
+      "file": "secrets/config.yml",
+      "line": 2
+    },
+    {
+      "rule_id": "PS-SECRET-001",
+      "engine": "secrets",
+      "file": "secrets/local.env",
+      "line": 1
+    },
+    {
+      "rule_id": "PS-SECRET-002",
+      "engine": "secrets",
+      "file": "secrets/private_key.pem",
+      "line": 1
+    },
+    {
+      "rule_id": "PS-SECRET-001",
+      "engine": "secrets",
+      "file": "secrets/provider_token.py",
+      "line": 1
+    },
+    {
+      "rule_id": "PS-SECRET-003",
+      "engine": "secrets",
+      "file": "secrets/provider_token.py",
+      "line": 1
+    },
+    {
+      "rule_id": "pipelinesentinel.python.eval",
+      "engine": "python-ast",
+      "file": "code/eval_input.py",
+      "line": 2
+    },
+    {
+      "rule_id": "pipelinesentinel.python.exec",
+      "engine": "python-ast",
+      "file": "code/exec_input.py",
+      "line": 2
+    },
+    {
+      "rule_id": "pipelinesentinel.python.subprocess-shell",
+      "engine": "python-ast",
+      "file": "code/subprocess_shell.py",
+      "line": 3
+    },
+    {
+      "rule_id": "pipelinesentinel.python.subprocess-shell",
+      "engine": "python-ast",
+      "file": "code/subprocess_output.py",
+      "line": 3
+    },
+    {
+      "rule_id": "PS-WORKFLOW-001",
+      "engine": "github-actions",
+      "file": ".github/workflows/write_permissions.yml",
+      "line": 4
+    },
+    {
+      "rule_id": "PS-WORKFLOW-003",
+      "engine": "github-actions",
+      "file": ".github/workflows/pr_target.yml",
+      "line": 3
+    },
+    {
+      "rule_id": "PS-WORKFLOW-002",
+      "engine": "github-actions",
+      "file": ".github/workflows/untrusted_expression.yml",
+      "line": 9
+    }
+  ]
+}

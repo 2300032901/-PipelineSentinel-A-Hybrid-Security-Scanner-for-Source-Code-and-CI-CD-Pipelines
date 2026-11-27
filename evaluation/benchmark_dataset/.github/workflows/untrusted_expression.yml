@@ -1,0 +1,9 @@
+name: Untrusted expression fixture
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  title:
+    steps:
+      - run: echo "${{ github.event.issue.title }}"

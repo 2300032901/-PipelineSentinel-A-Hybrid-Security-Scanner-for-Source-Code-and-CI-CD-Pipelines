@@ -1,0 +1,5 @@
+suppressions:
+  - rule_id: PS-SECRET-002
+    file: evaluation/benchmark_dataset/secrets/private_key.pem
+    line: 1
+    reason: Synthetic private-key header fixture used for scanner evaluation; not a real key.

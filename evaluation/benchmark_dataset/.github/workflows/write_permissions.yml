@@ -1,0 +1,9 @@
+name: Write permissions fixture
+on:
+  push:
+permissions:
+  contents: write
+jobs:
+  build:
+    steps:
+      - run: echo "build"

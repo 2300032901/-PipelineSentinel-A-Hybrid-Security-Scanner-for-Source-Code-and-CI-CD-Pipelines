@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "findings": [
+    {
+      "rule_id": "PS-SECRET-001",
+      "file": "vulnerable.py",
+      "line": 1
+    },
+    {
+      "rule_id": "pipelinesentinel.python.eval",
+      "file": "vulnerable.py",
+      "line": 5
+    },
+    {
+      "rule_id": "PS-WORKFLOW-003",
+      "file": ".github/workflows/unsafe.yml",
+      "line": 3
+    },
+    {
+      "rule_id": "PS-WORKFLOW-001",
+      "file": ".github/workflows/unsafe.yml",
+      "line": 4
+    },
+    {
+      "rule_id": "PS-WORKFLOW-002",
+      "file": ".github/workflows/unsafe.yml",
+      "line": 9
+    }
+  ]
+}

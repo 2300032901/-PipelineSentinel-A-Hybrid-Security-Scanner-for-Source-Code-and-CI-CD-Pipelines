@@ -1,0 +1,11 @@
+name: Safe CI
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    permissions:
+      contents: read
+    steps:
+      - run: echo "tests"
